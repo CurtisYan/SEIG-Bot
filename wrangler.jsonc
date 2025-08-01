@@ -8,11 +8,11 @@
     "enabled": true
   },
   "vars": {
-    "TELEGRAM_BOT_API_TOKEN": "8107906186:AAE8fB8icPOP9Uucla-5S_CjYEJM3vTtuIY",
-    "TELEGRAM_BOT_SECRET_TOKEN": "3344430ca33e054756c5f73d3e7aaa1cafe7400b2b3c94ebfa7dce793a59fba9",
-    "CHANNEL_ID": "-1002422251916",
+    "TELEGRAM_BOT_API_TOKEN": "",
+    "TELEGRAM_BOT_SECRET_TOKEN": "",
+    "CHANNEL_ID": "",
     "BOT_INFO": {
-        "id": 8107906186,
+        "id": ,
         "is_bot": true,
         "first_name": "SEIGBot",
         "username": "seig1bot",
