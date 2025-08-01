@@ -1,0 +1,40 @@
+{
+  "name": "ton_master_bot",
+  "version": "1.0.0",
+  "scripts": {
+    "run_dev": "export DEBUG='grammy*' && nodemon src/runtime.local.ts",
+    "wrangler_dev": "wrangler dev",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "Andrew C.",
+  "license": "ISC",
+  "dependencies": {
+    "@grammyjs/conversations": "^1.2.0",
+    "@grammyjs/i18n": "^1.0.1",
+    "@grammyjs/menu": "^1.2.1",
+    "@grammyjs/types": "3.18.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.34.0",
+    "socks-proxy-agent": "^8.0.5"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.7.5",
+    "@cloudflare/workers-types": "^4.20250313.0",
+    "@types/debug": "^4.1.12",
+    "@types/node": "^12.20.55",
+    "@types/node-fetch": "2.6.2",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.5.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "vitest": "~3.0.7",
+    "wrangler": "^4.0.0"
+  },
+  "packageManager": "pnpm@9.15.2+sha512.93e57b0126f0df74ce6bff29680394c0ba54ec47246b9cf321f0121d8d9bb03f750a705f24edc3c1180853afd7c2c3b94196d0a3d53d3e069d9e2793ef11f321",
+  "description": "这是一个 Telegram Bot 使用 grammY 开发框架的演示代码。",
+  "main": "index.js"
+}
